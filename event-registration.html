@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Registration</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet"/>
+</head>
+<body class="bg-light py-5">
+
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-8 col-lg-7">
+
+      <div class="card shadow-sm border-0">
+        <div class="card-header bg-primary text-white py-3">
+          <h4 class="mb-0 fw-semibold">Event Registration</h4>
+          <p class="mb-0 small opacity-75">Fill in your details to secure your spot</p>
+        </div>
+        <div class="card-body p-4">
+
+          <!-- Personal Information -->
+          <p class="text-uppercase text-muted small fw-semibold mb-3 border-bottom pb-2">Personal Information</p>
+
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label for="firstName" class="form-label">First Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="firstName" placeholder="Jane" required />
+            </div>
+            <div class="col-sm-6">
+              <label for="lastName" class="form-label">Last Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="lastName" placeholder="Smith" required />
+            </div>
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="col-sm-6">
+              <label for="phone" class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" id="phone" placeholder="+1 (555) 000-0000" />
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label for="password" class="form-label">Create Password <span class="text-danger">*</span></label>
+            <input type="password" class="form-control" id="password" placeholder="Minimum 8 characters" required />
+            <div class="form-text">Must be at least 8 characters.</div>
+          </div>
+
+          <!-- Event Preferences -->
+          <p class="text-uppercase text-muted small fw-semibold mb-3 border-bottom pb-2">Event Preferences</p>
+
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+              <label for="eventSession" class="form-label">Session <span class="text-danger">*</span></label>
+              <select class="form-select" id="eventSession" required>
+                <option value="" selected disabled>Select a session</option>
+                <option>Morning — 9:00 AM to 12:00 PM</option>
+                <option>Afternoon — 1:00 PM to 4:00 PM</option>
+                <option>Evening — 5:00 PM to 8:00 PM</option>
+                <option>Full Day — All Sessions</option>
+              </select>
+            </div>
+            <div class="col-sm-6">
+              <label for="ticketType" class="form-label">Ticket Type <span class="text-danger">*</span></label>
+              <select class="form-select" id="ticketType" required>
+                <option value="" selected disabled>Select ticket type</option>
+                <option>General Admission</option>
+                <option>VIP Access</option>
+                <option>Student / Concession</option>
+                <option>Group (5+)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label for="dietary" class="form-label">Dietary Requirements</label>
+            <select class="form-select" id="dietary">
+              <option value="">None</option>
+              <option>Vegetarian</option>
+              <option>Vegan</option>
+              <option>Gluten-Free</option>
+              <option>Halal</option>
+              <option>Kosher</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="mb-4">
+            <label for="notes" class="form-label">Additional Notes</label>
+            <textarea class="form-control" id="notes" rows="3" maxlength="200"
+              placeholder="Any accessibility needs or special requests…"></textarea>
+            <div class="form-text">Max 200 characters.</div>
+          </div>
+
+          <!-- Consent -->
+          <p class="text-uppercase text-muted small fw-semibold mb-3 border-bottom pb-2">Consent</p>
+
+          <div class="mb-3">
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="checkbox" id="terms" required />
+              <label class="form-check-label small" for="terms">
+                I agree to the <a href="#" class="text-primary">Terms &amp; Conditions</a> and <a href="#" class="text-primary">Privacy Policy</a> <span class="text-danger">*</span>
+              </label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="newsletter" />
+              <label class="form-check-label small" for="newsletter">
+                Send me updates about future events
+              </label>
+            </div>
+          </div>
+
+          <div class="d-grid mt-4">
+            <button type="submit" class="btn btn-primary btn-lg">Register Now</button>
+          </div>
+
+          <p class="text-center text-muted small mt-3 mb-0">
+            Fields marked <span class="text-danger">*</span> are required
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
